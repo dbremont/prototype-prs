@@ -1,0 +1,66 @@
+record task_alpha {
+  content: "Implement PRS parser";
+
+  detail {
+    resource-type: "github-issue";
+    uri: "https://github.com/example/repo/issues/42"
+  };
+
+  retention-policy: permanent;
+
+  temporal-metadata {
+    created-at: "2026-05-19T10:00:00Z";
+    updated-at: "2026-05-19T12:30:00Z";
+    deadline: "2026-06-01T00:00:00Z";
+    orientation: prospective;
+    projection-horizon: "30d"
+  };
+
+  contextual-metadata {
+    project-context: "prs-compiler";
+    organizational-context: "systems-research";
+    strategic-context: "language-design";
+    emotional-context: "neutral";
+    environmental-context: "local-dev";
+    location-context: "Santo Domingo"
+  };
+
+  epistemic-metadata {
+    confidence: 92%;
+    validation-state: confirmed;
+    inference-status: "direct-observation";
+    certainty-level: 0.95;
+    evidence-source: [
+      "design-spec",
+      "implementation-notes"
+    ]
+  };
+
+  operational-metadata {
+    execution-state: active;
+    priority: high;
+    delegation: worker_node_1;
+    coordination-state: "single-node";
+    actionability: true
+  };
+
+  lifecycle-metadata {
+    state: created;
+    revision: 1;
+    superseded-by: task_beta;
+    archived-at: "null"
+  };
+
+  relational-metadata {
+    (task_beta, supersedes);
+    (task_gamma, related-to)
+  };
+
+  general-metadata {
+    classification: "internal";
+    tags: ["parser", "tree-sitter", "dsl"];
+    domain: "language-theory";
+    cognitive-category: "structural-model";
+    operational-category: "compiler"
+  }
+}

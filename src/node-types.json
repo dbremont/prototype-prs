@@ -1,0 +1,1669 @@
+[
+  {
+    "type": "actionability",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "boolean",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "archived_at",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "timestamp",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "boolean",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "certainty_level",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "number",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "classification",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "cognitive_category",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "comment",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "confidence",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "percentage",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "contextual_field",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "emotional_context",
+          "named": true
+        },
+        {
+          "type": "environmental_context",
+          "named": true
+        },
+        {
+          "type": "location_context",
+          "named": true
+        },
+        {
+          "type": "organizational_context",
+          "named": true
+        },
+        {
+          "type": "project_context",
+          "named": true
+        },
+        {
+          "type": "strategic_context",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "contextual_field_list",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "contextual_field",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "contextual_metadata",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": false,
+      "types": [
+        {
+          "type": "contextual_field_list",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "coordination_state",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "created_at",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "timestamp",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "deadline",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "timestamp",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "delegation",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "identifier",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "document",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "record_entry",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "domain",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "duration",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "emotional_context",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "environmental_context",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "epistemic_field",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "certainty_level",
+          "named": true
+        },
+        {
+          "type": "confidence",
+          "named": true
+        },
+        {
+          "type": "evidence_source",
+          "named": true
+        },
+        {
+          "type": "inference_status",
+          "named": true
+        },
+        {
+          "type": "validation_state",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "epistemic_field_list",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "epistemic_field",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "epistemic_metadata",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": false,
+      "types": [
+        {
+          "type": "epistemic_field_list",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "evidence_source",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "list",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "execution_state",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "general_metadata_field",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "classification",
+          "named": true
+        },
+        {
+          "type": "cognitive_category",
+          "named": true
+        },
+        {
+          "type": "domain",
+          "named": true
+        },
+        {
+          "type": "operational_category",
+          "named": true
+        },
+        {
+          "type": "tags",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "general_metadata_field_list",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "general_metadata_field",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "inference_status",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "lifecycle_field",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "archived_at",
+          "named": true
+        },
+        {
+          "type": "lifecycle_state",
+          "named": true
+        },
+        {
+          "type": "revision",
+          "named": true
+        },
+        {
+          "type": "superseded_by",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "lifecycle_field_list",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "lifecycle_field",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "lifecycle_metadata",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": false,
+      "types": [
+        {
+          "type": "lifecycle_field_list",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "lifecycle_state",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "list",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": false,
+      "types": [
+        {
+          "type": "structured_value_list",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "location_context",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "object",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": false,
+      "types": [
+        {
+          "type": "pair_list",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "operational_category",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "operational_field",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "actionability",
+          "named": true
+        },
+        {
+          "type": "coordination_state",
+          "named": true
+        },
+        {
+          "type": "delegation",
+          "named": true
+        },
+        {
+          "type": "execution_state",
+          "named": true
+        },
+        {
+          "type": "priority",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "operational_field_list",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "operational_field",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "operational_metadata",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": false,
+      "types": [
+        {
+          "type": "operational_field_list",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "organizational_context",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "pair",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "structured_value",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "pair_list",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "pair",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "percentage",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "number",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "priority",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "project_context",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "projection_horizon",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "duration",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "record",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "record_field_list",
+          "named": true
+        },
+        {
+          "type": "record_id",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "record_content",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "structured_value",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "record_detail",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "resource_type_field",
+          "named": true
+        },
+        {
+          "type": "uri_field",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "record_entry",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "record",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "record_field",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "contextual_metadata",
+          "named": true
+        },
+        {
+          "type": "epistemic_metadata",
+          "named": true
+        },
+        {
+          "type": "lifecycle_metadata",
+          "named": true
+        },
+        {
+          "type": "operational_metadata",
+          "named": true
+        },
+        {
+          "type": "record_content",
+          "named": true
+        },
+        {
+          "type": "record_detail",
+          "named": true
+        },
+        {
+          "type": "record_general_metadata",
+          "named": true
+        },
+        {
+          "type": "record_retention_policy",
+          "named": true
+        },
+        {
+          "type": "relational_metadata",
+          "named": true
+        },
+        {
+          "type": "temporal_metadata",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "record_field_list",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "record_field",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "record_general_metadata",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": false,
+      "types": [
+        {
+          "type": "general_metadata_field_list",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "record_id",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "identifier",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "record_retention_policy",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "retention_policy_value",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "recurrence",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "relation",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "identifier",
+          "named": true
+        },
+        {
+          "type": "relation_type",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "relation_list",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "relation",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "relation_type",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "relational_metadata",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": false,
+      "types": [
+        {
+          "type": "relation_list",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "resource_type_field",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "retention_policy_value",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": false,
+      "types": [
+        {
+          "type": "duration",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "revision",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "number",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "strategic_context",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "string",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "structured_value",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "boolean",
+          "named": true
+        },
+        {
+          "type": "list",
+          "named": true
+        },
+        {
+          "type": "null",
+          "named": true
+        },
+        {
+          "type": "number",
+          "named": true
+        },
+        {
+          "type": "object",
+          "named": true
+        },
+        {
+          "type": "string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "structured_value_list",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "structured_value",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "superseded_by",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "identifier",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "tags",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "list",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "temporal_field",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "created_at",
+          "named": true
+        },
+        {
+          "type": "deadline",
+          "named": true
+        },
+        {
+          "type": "projection_horizon",
+          "named": true
+        },
+        {
+          "type": "recurrence",
+          "named": true
+        },
+        {
+          "type": "temporal_orientation",
+          "named": true
+        },
+        {
+          "type": "updated_at",
+          "named": true
+        },
+        {
+          "type": "valid_from",
+          "named": true
+        },
+        {
+          "type": "valid_until",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "temporal_field_list",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "temporal_field",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "temporal_metadata",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": false,
+      "types": [
+        {
+          "type": "temporal_field_list",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "temporal_orientation",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "timestamp",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "updated_at",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "timestamp",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "uri_field",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "valid_from",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "timestamp",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "valid_until",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "timestamp",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "validation_state",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "\"",
+    "named": false
+  },
+  {
+    "type": "%",
+    "named": false
+  },
+  {
+    "type": "(",
+    "named": false
+  },
+  {
+    "type": "(*",
+    "named": false
+  },
+  {
+    "type": ")",
+    "named": false
+  },
+  {
+    "type": "*)",
+    "named": false
+  },
+  {
+    "type": ",",
+    "named": false
+  },
+  {
+    "type": ":",
+    "named": false
+  },
+  {
+    "type": ";",
+    "named": false
+  },
+  {
+    "type": "[",
+    "named": false
+  },
+  {
+    "type": "]",
+    "named": false
+  },
+  {
+    "type": "actionability",
+    "named": false
+  },
+  {
+    "type": "active",
+    "named": false
+  },
+  {
+    "type": "archive-on-completion",
+    "named": false
+  },
+  {
+    "type": "archived",
+    "named": false
+  },
+  {
+    "type": "archived-at",
+    "named": false
+  },
+  {
+    "type": "blocked",
+    "named": false
+  },
+  {
+    "type": "causes",
+    "named": false
+  },
+  {
+    "type": "certainty-level",
+    "named": false
+  },
+  {
+    "type": "classification",
+    "named": false
+  },
+  {
+    "type": "cognitive-category",
+    "named": false
+  },
+  {
+    "type": "completed",
+    "named": false
+  },
+  {
+    "type": "confidence",
+    "named": false
+  },
+  {
+    "type": "confirmed",
+    "named": false
+  },
+  {
+    "type": "content",
+    "named": false
+  },
+  {
+    "type": "contextual-metadata",
+    "named": false
+  },
+  {
+    "type": "contradicts",
+    "named": false
+  },
+  {
+    "type": "coordination-state",
+    "named": false
+  },
+  {
+    "type": "created",
+    "named": false
+  },
+  {
+    "type": "created-at",
+    "named": false
+  },
+  {
+    "type": "critical",
+    "named": false
+  },
+  {
+    "type": "deadline",
+    "named": false
+  },
+  {
+    "type": "delegated",
+    "named": false
+  },
+  {
+    "type": "delegation",
+    "named": false
+  },
+  {
+    "type": "depends-on",
+    "named": false
+  },
+  {
+    "type": "deprecated",
+    "named": false
+  },
+  {
+    "type": "derived-from",
+    "named": false
+  },
+  {
+    "type": "detail",
+    "named": false
+  },
+  {
+    "type": "disputed",
+    "named": false
+  },
+  {
+    "type": "domain",
+    "named": false
+  },
+  {
+    "type": "emotional-context",
+    "named": false
+  },
+  {
+    "type": "environmental-context",
+    "named": false
+  },
+  {
+    "type": "epistemic-metadata",
+    "named": false
+  },
+  {
+    "type": "evidence-source",
+    "named": false
+  },
+  {
+    "type": "execution-state",
+    "named": false
+  },
+  {
+    "type": "false",
+    "named": false
+  },
+  {
+    "type": "general-metadata",
+    "named": false
+  },
+  {
+    "type": "high",
+    "named": false
+  },
+  {
+    "type": "identifier",
+    "named": true
+  },
+  {
+    "type": "inference-status",
+    "named": false
+  },
+  {
+    "type": "inferred",
+    "named": false
+  },
+  {
+    "type": "invalidated",
+    "named": false
+  },
+  {
+    "type": "lifecycle-metadata",
+    "named": false
+  },
+  {
+    "type": "location-context",
+    "named": false
+  },
+  {
+    "type": "low",
+    "named": false
+  },
+  {
+    "type": "medium",
+    "named": false
+  },
+  {
+    "type": "null",
+    "named": true
+  },
+  {
+    "type": "number",
+    "named": true
+  },
+  {
+    "type": "operational-category",
+    "named": false
+  },
+  {
+    "type": "operational-metadata",
+    "named": false
+  },
+  {
+    "type": "organizational-context",
+    "named": false
+  },
+  {
+    "type": "orientation",
+    "named": false
+  },
+  {
+    "type": "pending",
+    "named": false
+  },
+  {
+    "type": "permanent",
+    "named": false
+  },
+  {
+    "type": "present",
+    "named": false
+  },
+  {
+    "type": "priority",
+    "named": false
+  },
+  {
+    "type": "project-context",
+    "named": false
+  },
+  {
+    "type": "projection-horizon",
+    "named": false
+  },
+  {
+    "type": "prospective",
+    "named": false
+  },
+  {
+    "type": "record",
+    "named": false
+  },
+  {
+    "type": "recurrence",
+    "named": false
+  },
+  {
+    "type": "references",
+    "named": false
+  },
+  {
+    "type": "related-to",
+    "named": false
+  },
+  {
+    "type": "relational-metadata",
+    "named": false
+  },
+  {
+    "type": "resource-type",
+    "named": false
+  },
+  {
+    "type": "retention-policy",
+    "named": false
+  },
+  {
+    "type": "retrospective",
+    "named": false
+  },
+  {
+    "type": "review-periodic",
+    "named": false
+  },
+  {
+    "type": "revised",
+    "named": false
+  },
+  {
+    "type": "revision",
+    "named": false
+  },
+  {
+    "type": "speculative",
+    "named": false
+  },
+  {
+    "type": "state",
+    "named": false
+  },
+  {
+    "type": "strategic-context",
+    "named": false
+  },
+  {
+    "type": "superseded",
+    "named": false
+  },
+  {
+    "type": "superseded-by",
+    "named": false
+  },
+  {
+    "type": "supersedes",
+    "named": false
+  },
+  {
+    "type": "supports",
+    "named": false
+  },
+  {
+    "type": "tags",
+    "named": false
+  },
+  {
+    "type": "temporal-metadata",
+    "named": false
+  },
+  {
+    "type": "temporary",
+    "named": false
+  },
+  {
+    "type": "true",
+    "named": false
+  },
+  {
+    "type": "updated-at",
+    "named": false
+  },
+  {
+    "type": "uri",
+    "named": false
+  },
+  {
+    "type": "valid-from",
+    "named": false
+  },
+  {
+    "type": "valid-until",
+    "named": false
+  },
+  {
+    "type": "validation-state",
+    "named": false
+  },
+  {
+    "type": "{",
+    "named": false
+  },
+  {
+    "type": "}",
+    "named": false
+  }
+]
